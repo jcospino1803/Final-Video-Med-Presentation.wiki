@@ -1,0 +1,1 @@
+  What I learned is how to manipulate LCD screens, how to trouble shoot, including testing        and debugging. The process was fascinating, challenging but very rewarding. It was valuable experience to go from concept inspiration (Ideation) to prototyping to 3D Modeling, Designing schematics and finally coding. 
